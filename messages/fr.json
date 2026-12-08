@@ -1,0 +1,379 @@
+{
+  "metadata": {
+    "siteName": "Legend Travel",
+    "defaultTitle": "Legend Travel — Découvrez le Maroc. Vivez la légende.",
+    "defaultDescription": "Legend Travel est une agence de voyages marocaine basée à Rabat, qui organise des séjours tout compris à travers le Maroc, du Rif et de l'Atlas jusqu'au Sahara. Voyagez en confiance.",
+    "home": {
+      "title": "Legend Travel — Découvrez le Maroc. Vivez la légende.",
+      "description": "Des voyages authentiques au Maroc avec une agence basée à Rabat : week-ends en montagne, escapades dans le désert et séjours sur la côte, transport, hébergement, repas et guides inclus."
+    },
+    "destinations": {
+      "title": "Destinations au Maroc",
+      "description": "Explorez le Maroc avec Legend Travel : Marrakech, Chefchaouen, Fès, Merzouga, Essaouira, l'Atlas et bien plus."
+    },
+    "trips": {
+      "title": "Voyages et séjours",
+      "description": "Découvrez les voyages et séjours actuels de Legend Travel au Maroc : durée, prestations incluses et prix officiellement publiés."
+    },
+    "about": {
+      "title": "À propos de Legend Travel",
+      "description": "Découvrez Legend Travel, agence de voyages marocaine basée à Rabat. Voyagez en confiance dans le Rif, l'Atlas et le désert."
+    },
+    "gallery": {
+      "title": "Galerie",
+      "description": "Des moments de voyage Legend Travel et les paysages du Maroc, des dunes de Merzouga aux ruelles bleues de Chefchaouen."
+    },
+    "contact": {
+      "title": "Contacter Legend Travel",
+      "description": "Contactez Legend Travel sur WhatsApp, par téléphone ou par e-mail pour préparer votre prochain voyage au Maroc."
+    },
+    "credits": {
+      "title": "Crédits photo",
+      "description": "Crédits et licences des photographies utilisées sur le site de Legend Travel."
+    },
+    "destinationDetail": "Guide de voyage {name}, Maroc : incontournables, situation et voyages Legend Travel.",
+    "tripDetail": "{title} : {nights, plural, one {# nuit} other {# nuits}} avec Legend Travel. {summary}"
+  },
+  "nav": {
+    "home": "Accueil",
+    "destinations": "Destinations",
+    "trips": "Voyages",
+    "about": "À propos",
+    "gallery": "Galerie",
+    "contact": "Contact",
+    "primary": "Navigation principale",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue",
+    "chooseLanguage": "Choisir la langue",
+    "whatsapp": "Écrivez-nous",
+    "skipToContent": "Aller au contenu",
+    "homeLink": "Legend Travel — accueil",
+    "breadcrumb": "Fil d'Ariane"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "common": {
+    "exploreTrips": "Découvrir nos voyages",
+    "contactUs": "Nous contacter",
+    "viewDetails": "Voir le détail",
+    "viewAll": "Tout voir",
+    "discover": "Découvrir",
+    "nights": "{count, plural, one {# nuit} other {# nuits}}",
+    "price": "Prix",
+    "priceOnRequest": "Prix sur demande",
+    "pricePublished": "Prix publié par l'agence. Vérifiez les disponibilités sur WhatsApp.",
+    "duration": "Durée",
+    "destination": "Destination",
+    "region": "Région",
+    "inquireWhatsapp": "Se renseigner sur WhatsApp",
+    "callUs": "Appelez-nous",
+    "emailUs": "Écrivez-nous",
+    "followInstagram": "Suivre sur Instagram",
+    "photoCredit": "Photo",
+    "backToTop": "Retour en haut",
+    "readMore": "En savoir plus",
+    "close": "Fermer",
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "regions": {
+    "north": "Nord et Rif",
+    "imperial": "Villes impériales",
+    "atlantic": "Côte atlantique",
+    "atlas": "Montagnes de l'Atlas",
+    "desert": "Désert"
+  },
+  "experienceTypes": {
+    "mountain": "Montagne",
+    "hiking": "Randonnée",
+    "snow": "Neige",
+    "nature": "Nature",
+    "desert": "Désert",
+    "coastal": "Littoral",
+    "cultural": "Culture",
+    "historical": "Histoire",
+    "food": "Gastronomie et traditions"
+  },
+  "categories": {
+    "weekend": "Escapade week-end",
+    "group": "Voyage en groupe",
+    "private": "Voyage privé",
+    "day-trip": "Excursion à la journée"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Agence de voyages marocaine · Rabat",
+      "title": "Découvrez le Maroc. Vivez la légende.",
+      "description": "Des voyages authentiques. Des souvenirs inoubliables. Votre Maroc, à votre façon — des forêts de cèdres du Rif aux dunes du Sahara.",
+      "caption": "Erg Chebbi, Merzouga",
+      "scroll": "Défiler pour explorer"
+    },
+    "destinations": {
+      "eyebrow": "Destinations",
+      "title": "Huit visages du Maroc",
+      "intro": "Villes impériales, cités bleues de montagne, ports de l'Atlantique et grandes dunes du Sud. Choisissez un lieu, nous vous y emmenons.",
+      "cta": "Toutes les destinations"
+    },
+    "trips": {
+      "eyebrow": "Voyages et séjours",
+      "title": "Nos prochains départs",
+      "intro": "Des séjours week-end publiés par Legend Travel, avec transport, hébergement, repas, guides et animation inclus.",
+      "cta": "Voir tous les voyages",
+      "empty": "De nouveaux séjours arrivent bientôt. Écrivez-nous sur WhatsApp pour les prochains départs."
+    },
+    "why": {
+      "eyebrow": "Pourquoi Legend Travel",
+      "title": "Voyagez en confiance",
+      "intro": "Notre devise est simple, et chaque voyage que nous organisons est pensé autour d'elle."
+    },
+    "experiences": {
+      "eyebrow": "Expériences marocaines",
+      "title": "Choisissez votre façon de voyager",
+      "intro": "Six manières de vivre le Maroc, des week-ends en montagne aux grandes tablées autour d'un tajine.",
+      "explore": "Explorer les destinations"
+    },
+    "about": {
+      "eyebrow": "À propos",
+      "title": "Une agence marocaine, en route avec vous",
+      "text": "Legend Travel est une agence de voyages basée à Rabat. Nous organisons des voyages partout au Maroc, pour les Marocains comme pour les visiteurs : week-ends en montagne dans le Rif et l'Atlas, escapades à Merzouga et à Agafay, et circuits le long de la côte nord.",
+      "statCommunity": "abonnés sur Instagram",
+      "statBase": "Notre port d'attache",
+      "statAllIn": "prestations incluses dans chaque séjour",
+      "imageCaption": "Kasbah des Oudayas, Rabat",
+      "cta": "Notre histoire"
+    },
+    "gallery": {
+      "eyebrow": "Galerie",
+      "title": "Des moments sur la route",
+      "cta": "Ouvrir la galerie"
+    },
+    "testimonials": {
+      "eyebrow": "Paroles de voyageurs",
+      "title": "Ce que disent nos voyageurs",
+      "source": "Voir l'original"
+    },
+    "instagram": {
+      "eyebrow": "Instagram",
+      "title": "Suivez le voyage",
+      "intro": "Nos derniers voyages, nos stories et les retours de nos voyageurs sont sur Instagram.",
+      "highlights": "Stories à la une",
+      "latest": "Dernières publications",
+      "cta": "Suivre {handle}"
+    },
+    "finalCta": {
+      "title": "Votre aventure marocaine commence ici.",
+      "text": "Dites-nous où vous aimeriez partir. Notre équipe vous répond sur WhatsApp avec les dates, les prix et les disponibilités.",
+      "primary": "Écrivez-nous sur WhatsApp",
+      "secondary": "Voir les voyages"
+    }
+  },
+  "destinationsPage": {
+    "eyebrow": "Destinations",
+    "title": "Où aimeriez-vous partir ?",
+    "intro": "De la Méditerranée au Sahara, un guide des lieux que nous aimons au Maroc.",
+    "searchLabel": "Rechercher une destination",
+    "searchPlaceholder": "Une ville, une région, un incontournable…",
+    "allRegions": "Toutes les régions",
+    "filterByRegion": "Filtrer par région",
+    "results": "{count, plural, =0 {Aucune destination} one {# destination} other {# destinations}}",
+    "noResults": "Aucune destination ne correspond à votre recherche.",
+    "clear": "Effacer la recherche"
+  },
+  "destinationDetail": {
+    "breadcrumb": "Destinations",
+    "location": "Situation",
+    "region": "Région",
+    "highlights": "Incontournables",
+    "about": "À propos de {name}",
+    "relatedTrips": "Voyages vers {name}",
+    "noTrips": "Nous n'avons pas de séjour publié pour {name} en ce moment. Écrivez-nous sur WhatsApp : nous vous informerons des prochains départs.",
+    "askWhatsapp": "Se renseigner sur {name}",
+    "more": "Autres destinations",
+    "whatsappMessage": "Bonjour Legend Travel ! J'aimerais partir à {name}. Avez-vous des voyages prévus prochainement ?"
+  },
+  "tripsPage": {
+    "eyebrow": "Voyages et séjours",
+    "title": "Des voyages à travers le Maroc",
+    "intro": "Chaque séjour ci-dessous est publié par Legend Travel. Les prix ne sont affichés que lorsque l'agence les a annoncés officiellement.",
+    "filters": "Filtres",
+    "destination": "Destination",
+    "duration": "Durée",
+    "experience": "Expérience",
+    "category": "Type de voyage",
+    "all": "Tous",
+    "durationShort": "1 à 2 nuits",
+    "durationMedium": "3 à 5 nuits",
+    "durationLong": "6 nuits et plus",
+    "results": "{count, plural, =0 {Aucun voyage} one {# voyage} other {# voyages}}",
+    "reset": "Réinitialiser",
+    "noResults": "Aucun voyage ne correspond à ces filtres.",
+    "noResultsHint": "Essayez un autre filtre ou interrogez-nous sur WhatsApp au sujet des prochains départs."
+  },
+  "trip": {
+    "breadcrumb": "Voyages",
+    "overview": "Présentation",
+    "highlights": "Points forts",
+    "itinerary": "Programme",
+    "day": "Jour {number}",
+    "itineraryOnRequest": "Le programme détaillé jour par jour est communiqué par l'équipe pour chaque départ. Demandez-le-nous sur WhatsApp et nous vous l'enverrons.",
+    "included": "Inclus",
+    "excluded": "Non inclus",
+    "excludedOnRequest": "Demandez à l'équipe quels extras ne sont pas compris dans ce séjour.",
+    "practical": "Bon à savoir",
+    "gallery": "Galerie",
+    "officialPoster": "Affiche officielle",
+    "related": "Vous aimerez aussi",
+    "inquireTitle": "Ce voyage vous intéresse ?",
+    "inquireText": "Envoyez-nous un message : nous vous répondrons avec les dates, les disponibilités et les modalités de réservation.",
+    "orCall": "Ou appelez-nous",
+    "source": "Publié par l'agence le {date}",
+    "viewSource": "Voir la publication",
+    "facts": "Le voyage en bref",
+    "destinationGuide": "Guide de la destination"
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Voyagez en confiance",
+    "intro": "Legend Travel est une agence de voyages marocaine basée à Rabat, qui organise des voyages à travers tout le pays pour les Marocains et les visiteurs internationaux.",
+    "storyTitle": "Qui sommes-nous",
+    "story": [
+      "Nous organisons des voyages au Maroc : des week-ends dans les montagnes du Rif et de l'Atlas, des escapades dans le désert de Merzouga et d'Agafay, et des circuits dans le Nord, de Chefchaouen à Al Hoceima.",
+      "Nos séjours sont pensés pour être simples : transport, hébergement, repas, guides et animation sont organisés pour vous. Il ne vous reste qu'à profiter de la route, des paysages et des personnes avec qui vous voyagez."
+    ],
+    "missionTitle": "Notre mission",
+    "mission": "Rendre les plus beaux endroits du Maroc accessibles, en bonne compagnie, avec une équipe sur qui compter du premier message jusqu'au retour.",
+    "valuesTitle": "Nos valeurs",
+    "whyTitle": "Pourquoi voyager avec nous",
+    "communityTitle": "Une communauté qui grandit",
+    "communityText": "{count} voyageurs et amis suivent nos voyages sur Instagram.",
+    "ctaTitle": "Vous préparez votre prochaine escapade ?",
+    "ctaText": "Dites-nous ce que vous avez en tête. Nous vous répondrons avec nos prochains départs."
+  },
+  "galleryPage": {
+    "eyebrow": "Galerie",
+    "title": "Le Maroc à travers notre regard",
+    "intro": "Des moments de nos voyages, partagés par l'équipe sur Instagram, et les paysages qui les inspirent.",
+    "agencyTitle": "Pendant nos voyages",
+    "agencyIntro": "Images extraites des reels publiés par Legend Travel.",
+    "landscapesTitle": "Paysages du Maroc",
+    "watchReels": "Voir nos reels",
+    "openImage": "Ouvrir l'image : {caption}",
+    "dialogLabel": "Visionneuse d'images"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Préparons votre voyage",
+    "intro": "WhatsApp est le moyen le plus rapide de nous joindre. Vous pouvez aussi nous appeler ou nous écrire.",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "Dates, prix et disponibilités : posez-nous vos questions.",
+    "phoneTitle": "Téléphone",
+    "emailTitle": "E-mail",
+    "basedIn": "Basés à",
+    "social": "Suivez-nous",
+    "hours": "Réponse aux messages tous les jours",
+    "formTitle": "Envoyez-nous un message",
+    "formIntro": "Remplissez le formulaire et nous reviendrons vers vous. Vous pouvez aussi envoyer votre message directement sur WhatsApp.",
+    "name": "Nom complet",
+    "contactField": "E-mail ou téléphone",
+    "contactHint": "Pour que nous puissions vous répondre",
+    "trip": "Voyage qui vous intéresse",
+    "tripNone": "Question générale",
+    "message": "Message",
+    "submit": "Envoyer le message",
+    "sending": "Envoi en cours…",
+    "successTitle": "Message reçu",
+    "successText": "Merci ! L'équipe Legend Travel vous contactera très bientôt.",
+    "sendViaWhatsapp": "Envoyer via WhatsApp",
+    "whatsappFallback": "Votre message est prêt. Envoyez-le-nous sur WhatsApp pour joindre directement l'équipe.",
+    "privacy": "Vos coordonnées servent uniquement à répondre à votre demande.",
+    "errors": {
+      "nameRequired": "Veuillez indiquer votre nom.",
+      "nameTooLong": "Votre nom est trop long.",
+      "contactInvalid": "Indiquez une adresse e-mail ou un numéro de téléphone valide.",
+      "messageShort": "Votre message doit contenir au moins 10 caractères.",
+      "messageLong": "Votre message est trop long (2000 caractères maximum).",
+      "generic": "Une erreur est survenue. Réessayez ou contactez-nous sur WhatsApp.",
+      "rateLimited": "Trop de messages envoyés. Patientez quelques minutes ou contactez-nous sur WhatsApp."
+    },
+    "whatsappTemplate": "Bonjour Legend Travel ! Je m'appelle {name}.\n{message}\nContact : {contact}"
+  },
+  "whatsapp": {
+    "trip": "Bonjour Legend Travel ! Je suis intéressé(e) par votre voyage {trip}. Pourriez-vous me communiquer plus de détails, les tarifs et les disponibilités ?",
+    "general": "Bonjour Legend Travel ! J'aimerais avoir des informations sur vos prochains voyages.",
+    "floating": "Discuter avec nous sur WhatsApp",
+    "unavailable": "Numéro WhatsApp non configuré"
+  },
+  "footer": {
+    "tagline": "Découvrez le Maroc. Vivez la légende.",
+    "about": "Agence de voyages marocaine basée à Rabat. Voyagez en confiance.",
+    "explore": "Explorer",
+    "destinations": "Destinations",
+    "contact": "Contact",
+    "follow": "Suivre",
+    "rights": "© {year} Legend Travel. Tous droits réservés.",
+    "credits": "Crédits photo",
+    "language": "Langue"
+  },
+  "credits": {
+    "eyebrow": "Crédits",
+    "title": "Crédits photo",
+    "intro": "Les photos de destinations proviennent de Wikimedia Commons, sous les licences indiquées ci-dessous. Les images signalées Legend Travel appartiennent à l'agence.",
+    "agency": "Images publiées par Legend Travel sur ses comptes officiels.",
+    "by": "par",
+    "license": "Licence",
+    "source": "Source"
+  },
+  "notFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Ce chemin ne mène nulle part",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée. Reprenons la route.",
+    "home": "Retour à l'accueil",
+    "trips": "Voir nos voyages"
+  },
+  "error": {
+    "title": "Une erreur est survenue",
+    "text": "Un problème inattendu s'est produit. Veuillez réessayer.",
+    "retry": "Réessayer"
+  },
+  "admin": {
+    "title": "Administration Legend Travel",
+    "login": {
+      "title": "Connexion",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "invalid": "E-mail ou mot de passe incorrect.",
+      "rateLimited": "Trop de tentatives. Réessayez dans 15 minutes.",
+      "notConfigured": "L'accès administrateur n'est pas configuré. Définissez ADMIN_EMAIL, ADMIN_PASSWORD_HASH et AUTH_SECRET."
+    },
+    "logout": "Se déconnecter",
+    "viewSite": "Voir le site",
+    "dashboard": "Tableau de bord",
+    "trips": "Voyages",
+    "destinations": "Destinations",
+    "testimonials": "Témoignages",
+    "messages": "Messages",
+    "dbRequired": "La modification du contenu nécessite une base PostgreSQL. Définissez DATABASE_URL, lancez les migrations et le seed, puis définissez CONTENT_SOURCE=database.",
+    "staticMode": "Le site public lit actuellement le contenu depuis les fichiers de src/content (CONTENT_SOURCE n'est pas « database »).",
+    "new": "Nouveau",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "save": "Enregistrer",
+    "saved": "Enregistré.",
+    "cancel": "Annuler",
+    "published": "Publié",
+    "draft": "Brouillon",
+    "featured": "Mis en avant",
+    "verified": "Vérifié",
+    "confirmDelete": "Supprimer définitivement cet élément ?",
+    "empty": "Rien pour le moment.",
+    "invalid": "Veuillez corriger les champs signalés.",
+    "handled": "Traité",
+    "markHandled": "Marquer comme traité",
+    "count": "{count, plural, =0 {aucun} one {# élément} other {# éléments}}"
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "metadata": {
+    "siteName": "Legend Travel",
+    "defaultTitle": "Legend Travel — Discover Morocco. Live the Legend.",
+    "defaultDescription": "Legend Travel is a Moroccan travel agency based in Rabat, organizing all-inclusive trips across Morocco — from the Rif and the Atlas to the Sahara. Travel with confidence.",
+    "home": {
+      "title": "Legend Travel — Discover Morocco. Live the Legend.",
+      "description": "Authentic journeys across Morocco with a Rabat-based agency: mountain weekends, desert escapes and coastal trips with transport, stay, meals and guides included."
+    },
+    "destinations": {
+      "title": "Destinations in Morocco",
+      "description": "Explore Morocco with Legend Travel: Marrakech, Chefchaouen, Fes, Merzouga, Essaouira, the Atlas Mountains and more."
+    },
+    "trips": {
+      "title": "Trips & Packages",
+      "description": "Browse Legend Travel's current trips and packages across Morocco, with duration, inclusions and officially published prices."
+    },
+    "about": {
+      "title": "About Legend Travel",
+      "description": "Meet Legend Travel, a Moroccan travel agency based in Rabat. Travel with confidence across the Rif, the Atlas and the desert."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Moments from Legend Travel trips and the landscapes of Morocco, from the dunes of Merzouga to the blue lanes of Chefchaouen."
+    },
+    "contact": {
+      "title": "Contact Legend Travel",
+      "description": "Contact Legend Travel on WhatsApp, by phone or by email to plan your next trip in Morocco."
+    },
+    "credits": {
+      "title": "Photo credits",
+      "description": "Credits and licences for the photography used on the Legend Travel website."
+    },
+    "destinationDetail": "Travel guide to {name}, Morocco: highlights, location and Legend Travel trips.",
+    "tripDetail": "{title}: {nights, plural, one {# night} other {# nights}} with Legend Travel. {summary}"
+  },
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "trips": "Trips",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "primary": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "chooseLanguage": "Choose language",
+    "whatsapp": "WhatsApp us",
+    "skipToContent": "Skip to content",
+    "homeLink": "Legend Travel — home",
+    "breadcrumb": "Breadcrumb"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "common": {
+    "exploreTrips": "Explore our trips",
+    "contactUs": "Contact us",
+    "viewDetails": "View details",
+    "viewAll": "View all",
+    "discover": "Discover",
+    "nights": "{count, plural, one {# night} other {# nights}}",
+    "price": "Price",
+    "priceOnRequest": "Price on request",
+    "pricePublished": "Price as published by the agency. Confirm availability on WhatsApp.",
+    "duration": "Duration",
+    "destination": "Destination",
+    "region": "Region",
+    "inquireWhatsapp": "Inquire on WhatsApp",
+    "callUs": "Call us",
+    "emailUs": "Email us",
+    "followInstagram": "Follow on Instagram",
+    "photoCredit": "Photo",
+    "backToTop": "Back to top",
+    "readMore": "Read more",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "regions": {
+    "north": "North & Rif",
+    "imperial": "Imperial cities",
+    "atlantic": "Atlantic coast",
+    "atlas": "Atlas Mountains",
+    "desert": "Desert"
+  },
+  "experienceTypes": {
+    "mountain": "Mountain",
+    "hiking": "Hiking",
+    "snow": "Snow",
+    "nature": "Nature",
+    "desert": "Desert",
+    "coastal": "Coastal",
+    "cultural": "Cultural",
+    "historical": "Historical",
+    "food": "Food & traditions"
+  },
+  "categories": {
+    "weekend": "Weekend getaway",
+    "group": "Group trip",
+    "private": "Private trip",
+    "day-trip": "Day trip"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Moroccan travel agency · Rabat",
+      "title": "Discover Morocco. Live the Legend.",
+      "description": "Authentic journeys. Unforgettable memories. Your Morocco, your way — from the cedar forests of the Rif to the dunes of the Sahara.",
+      "caption": "Erg Chebbi, Merzouga",
+      "scroll": "Scroll to explore"
+    },
+    "destinations": {
+      "eyebrow": "Destinations",
+      "title": "Eight faces of Morocco",
+      "intro": "Imperial cities, blue mountain towns, Atlantic ports and the great dunes of the south. Start with a place, and we'll help you get there.",
+      "cta": "All destinations"
+    },
+    "trips": {
+      "eyebrow": "Trips & packages",
+      "title": "Our current departures",
+      "intro": "Weekend packages published by Legend Travel, with transport, accommodation, meals, guides and entertainment included.",
+      "cta": "See all trips",
+      "empty": "New packages are coming soon. Message us on WhatsApp for the next departures."
+    },
+    "why": {
+      "eyebrow": "Why Legend Travel",
+      "title": "Travel with confidence",
+      "intro": "Our motto is simple, and every trip we organize is built around it."
+    },
+    "experiences": {
+      "eyebrow": "Moroccan experiences",
+      "title": "Choose your kind of journey",
+      "intro": "Six ways to experience Morocco, from mountain weekends to long tables of tagine.",
+      "explore": "Explore destinations"
+    },
+    "about": {
+      "eyebrow": "About us",
+      "title": "A Moroccan agency, on the road with you",
+      "text": "Legend Travel is a travel agency based in Rabat. We organize trips across Morocco for Moroccans and visitors alike — mountain weekends in the Rif and the Atlas, escapes to Merzouga and Agafay, and journeys along the northern coast.",
+      "statCommunity": "followers on Instagram",
+      "statBase": "Our home base",
+      "statAllIn": "services included in every package",
+      "imageCaption": "Kasbah of the Udayas, Rabat",
+      "cta": "Our story"
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "Moments on the road",
+      "cta": "Open the gallery"
+    },
+    "testimonials": {
+      "eyebrow": "Traveller stories",
+      "title": "What our travellers say",
+      "source": "View original"
+    },
+    "instagram": {
+      "eyebrow": "Instagram",
+      "title": "Follow the journey",
+      "intro": "Our latest trips, stories and traveller feedback live on Instagram.",
+      "highlights": "Story highlights",
+      "latest": "Latest posts",
+      "cta": "Follow {handle}"
+    },
+    "finalCta": {
+      "title": "Your Moroccan adventure starts here.",
+      "text": "Tell us where you'd like to go. Our team replies on WhatsApp with dates, prices and availability.",
+      "primary": "Message us on WhatsApp",
+      "secondary": "Browse trips"
+    }
+  },
+  "destinationsPage": {
+    "eyebrow": "Destinations",
+    "title": "Where would you like to go?",
+    "intro": "From the Mediterranean to the Sahara, a guide to the places we love across Morocco.",
+    "searchLabel": "Search destinations",
+    "searchPlaceholder": "Search a city, region or highlight…",
+    "allRegions": "All regions",
+    "filterByRegion": "Filter by region",
+    "results": "{count, plural, =0 {No destinations} one {# destination} other {# destinations}}",
+    "noResults": "No destination matches your search.",
+    "clear": "Clear search"
+  },
+  "destinationDetail": {
+    "breadcrumb": "Destinations",
+    "location": "Location",
+    "region": "Region",
+    "highlights": "Highlights",
+    "about": "About {name}",
+    "relatedTrips": "Trips to {name}",
+    "noTrips": "We don't have a published package for {name} right now. Ask us on WhatsApp — we'll tell you about upcoming departures.",
+    "askWhatsapp": "Ask about {name}",
+    "more": "More destinations",
+    "whatsappMessage": "Hello Legend Travel! I'd like to travel to {name}. Do you have any upcoming trips?"
+  },
+  "tripsPage": {
+    "eyebrow": "Trips & packages",
+    "title": "Journeys across Morocco",
+    "intro": "Every package below is published by Legend Travel. Prices are shown only when the agency has announced them officially.",
+    "filters": "Filters",
+    "destination": "Destination",
+    "duration": "Duration",
+    "experience": "Experience",
+    "category": "Travel style",
+    "all": "All",
+    "durationShort": "1–2 nights",
+    "durationMedium": "3–5 nights",
+    "durationLong": "6+ nights",
+    "results": "{count, plural, =0 {No trips} one {# trip} other {# trips}}",
+    "reset": "Reset filters",
+    "noResults": "No trip matches these filters.",
+    "noResultsHint": "Try another filter, or ask us on WhatsApp about upcoming departures."
+  },
+  "trip": {
+    "breadcrumb": "Trips",
+    "overview": "Overview",
+    "highlights": "Highlights",
+    "itinerary": "Itinerary",
+    "day": "Day {number}",
+    "itineraryOnRequest": "The detailed day-by-day programme is shared by the team for each departure. Ask us on WhatsApp and we'll send it to you.",
+    "included": "Included",
+    "excluded": "Not included",
+    "excludedOnRequest": "Ask the team which extras are not included in this package.",
+    "practical": "Good to know",
+    "gallery": "Gallery",
+    "officialPoster": "Official poster",
+    "related": "You may also like",
+    "inquireTitle": "Interested in this trip?",
+    "inquireText": "Send us a message and we'll reply with dates, availability and booking details.",
+    "orCall": "Or call us",
+    "source": "Published by the agency on {date}",
+    "viewSource": "View post",
+    "facts": "Trip facts",
+    "destinationGuide": "Destination guide"
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "Travel with confidence",
+    "intro": "Legend Travel is a Moroccan travel agency based in Rabat, organizing trips across the country for Moroccans and international visitors.",
+    "storyTitle": "Who we are",
+    "story": [
+      "We organize trips within Morocco: weekends in the mountains of the Rif and the Atlas, escapes to the desert of Merzouga and Agafay, and journeys along the north, from Chefchaouen to Al Hoceima.",
+      "Our packages are built to be simple: transport, accommodation, meals, guides and entertainment are organized for you, so you can focus on the road, the landscapes and the people you travel with."
+    ],
+    "missionTitle": "Our mission",
+    "mission": "To make Morocco's most beautiful places easy to reach, in good company, with a team you can count on from the first message to the return home.",
+    "valuesTitle": "What we stand for",
+    "whyTitle": "Why travel with us",
+    "communityTitle": "A growing community",
+    "communityText": "{count} travellers and friends follow our trips on Instagram.",
+    "ctaTitle": "Planning your next escape?",
+    "ctaText": "Tell us what you have in mind. We'll reply with our next departures."
+  },
+  "galleryPage": {
+    "eyebrow": "Gallery",
+    "title": "Morocco through our lens",
+    "intro": "Moments from our trips, shared by the team on Instagram, and the landscapes that inspire them.",
+    "agencyTitle": "On our trips",
+    "agencyIntro": "Stills from reels published by Legend Travel.",
+    "landscapesTitle": "Landscapes of Morocco",
+    "watchReels": "Watch our reels",
+    "openImage": "Open image: {caption}",
+    "dialogLabel": "Image viewer"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's plan your trip",
+    "intro": "WhatsApp is the fastest way to reach us. You can also call or email us.",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "Ask about dates, prices and availability.",
+    "phoneTitle": "Phone",
+    "emailTitle": "Email",
+    "basedIn": "Based in",
+    "social": "Follow us",
+    "hours": "Messages answered every day",
+    "formTitle": "Send us a message",
+    "formIntro": "Fill in the form and we'll get back to you. Your message can also be sent straight to WhatsApp.",
+    "name": "Full name",
+    "contactField": "Email or phone",
+    "contactHint": "So we can reply to you",
+    "trip": "Trip you're interested in",
+    "tripNone": "General question",
+    "message": "Message",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "successTitle": "Message received",
+    "successText": "Thank you! The Legend Travel team will contact you soon.",
+    "sendViaWhatsapp": "Send via WhatsApp",
+    "whatsappFallback": "Your message is ready. Send it to us on WhatsApp to reach the team directly.",
+    "privacy": "We only use your details to reply to your request.",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "nameTooLong": "Your name is too long.",
+      "contactInvalid": "Enter a valid email address or phone number.",
+      "messageShort": "Your message should be at least 10 characters.",
+      "messageLong": "Your message is too long (2000 characters max).",
+      "generic": "Something went wrong. Please try again or contact us on WhatsApp.",
+      "rateLimited": "Too many messages. Please wait a few minutes or contact us on WhatsApp."
+    },
+    "whatsappTemplate": "Hello Legend Travel! My name is {name}.\n{message}\nContact: {contact}"
+  },
+  "whatsapp": {
+    "trip": "Hello Legend Travel! I'm interested in your {trip} trip. Could you please share more details, prices, availability, and booking information?",
+    "general": "Hello Legend Travel! I'd like some information about your upcoming trips.",
+    "floating": "Chat with us on WhatsApp",
+    "unavailable": "WhatsApp number not configured"
+  },
+  "footer": {
+    "tagline": "Discover Morocco. Live the Legend.",
+    "about": "A Moroccan travel agency based in Rabat. Travel with confidence.",
+    "explore": "Explore",
+    "destinations": "Destinations",
+    "contact": "Contact",
+    "follow": "Follow",
+    "rights": "© {year} Legend Travel. All rights reserved.",
+    "credits": "Photo credits",
+    "language": "Language"
+  },
+  "credits": {
+    "eyebrow": "Credits",
+    "title": "Photo credits",
+    "intro": "Destination photography on this site comes from Wikimedia Commons under the licences below. Photos marked as Legend Travel belong to the agency.",
+    "agency": "Images published by Legend Travel on its official accounts.",
+    "by": "by",
+    "license": "Licence",
+    "source": "Source"
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This path leads nowhere",
+    "text": "The page you're looking for doesn't exist or has moved. Let's get you back on the road.",
+    "home": "Back to home",
+    "trips": "See our trips"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  },
+  "admin": {
+    "title": "Legend Travel admin",
+    "login": {
+      "title": "Sign in",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "invalid": "Invalid email or password.",
+      "rateLimited": "Too many attempts. Try again in 15 minutes.",
+      "notConfigured": "Admin access is not configured. Set ADMIN_EMAIL, ADMIN_PASSWORD_HASH and AUTH_SECRET."
+    },
+    "logout": "Sign out",
+    "viewSite": "View site",
+    "dashboard": "Dashboard",
+    "trips": "Trips",
+    "destinations": "Destinations",
+    "testimonials": "Testimonials",
+    "messages": "Messages",
+    "dbRequired": "Content editing needs a PostgreSQL database. Set DATABASE_URL, run the migrations and seed, then set CONTENT_SOURCE=database.",
+    "staticMode": "The public site currently reads content from the files in src/content (CONTENT_SOURCE is not \"database\").",
+    "new": "New",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "saved": "Saved.",
+    "cancel": "Cancel",
+    "published": "Published",
+    "draft": "Draft",
+    "featured": "Featured",
+    "verified": "Verified",
+    "confirmDelete": "Delete this item permanently?",
+    "empty": "Nothing here yet.",
+    "invalid": "Please fix the highlighted fields.",
+    "handled": "Handled",
+    "markHandled": "Mark as handled",
+    "count": "{count, plural, =0 {none} one {# item} other {# items}}"
+  }
+}

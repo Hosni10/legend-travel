@@ -1,0 +1,112 @@
+// Legend Travel content database (optional).
+// The site runs on the typed files in src/content until CONTENT_SOURCE=database.
+// Localized fields are JSON objects shaped { "en": ..., "fr": ..., "ar": ... }.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Destination {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  order       Int      @default(0)
+  featured    Boolean  @default(false)
+  published   Boolean  @default(true)
+  region      String
+  name        Json
+  location    Json
+  tagline     Json
+  description Json
+  highlights  Json
+  image       Json
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Trip {
+  id              String    @id @default(cuid())
+  slug            String    @unique
+  order           Int       @default(0)
+  featured        Boolean   @default(false)
+  published       Boolean   @default(false)
+  destinationSlug String
+  title           Json
+  area            Json
+  summary         Json
+  overview        Json
+  nights          Int
+  /// Only set when the agency officially publishes a price.
+  priceAmount     Int?
+  priceNote       Json?
+  experiences     String[]
+  categories      String[]
+  coverImage      Json
+  gallery         Json      @default("[]")
+  highlights      Json
+  itinerary       Json      @default("[]")
+  included        Json
+  excluded        Json
+  practicalInfo   Json
+  sourceLabel     String?
+  sourceUrl       String?
+  sourceDate      DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@index([destinationSlug])
+}
+
+model Testimonial {
+  id        String   @id @default(cuid())
+  author    String
+  quote     String
+  locale    String
+  tripSlug  String?
+  /// Link to the original review (Instagram story, Google review, etc.).
+  sourceUrl String?
+  /// Must be confirmed by the agency before it can be published.
+  verified  Boolean  @default(false)
+  published Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model BlogPost {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  title       Json
+  excerpt     Json
+  body        Json
+  coverImage  Json?
+  published   Boolean   @default(false)
+  publishedAt DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model MediaAsset {
+  id        String   @id @default(cuid())
+  url       String
+  alt       Json
+  width     Int
+  height    Int
+  credit    String?
+  createdAt DateTime @default(now())
+}
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  contact   String
+  tripSlug  String?
+  message   String
+  locale    String
+  handled   Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}

@@ -1,0 +1,254 @@
+{
+  "/images/hero/merzouga-dunes.jpg": {
+    "title": "Merzouga Large Dune 2011.jpg",
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Merzouga_Large_Dune_2011.jpg",
+    "width": 2000,
+    "height": 1311
+  },
+  "/images/destinations/marrakech.jpg": {
+    "title": "Jemaa el-Fnaa Marrakech at sunset.jpg",
+    "author": "Herokk",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+    "width": 2000,
+    "height": 1500
+  },
+  "/images/destinations/chefchaouen.jpg": {
+    "title": "Chefchaouen - blue city in Morocco.jpg",
+    "author": "Ekaterina Kvelidze",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chefchaouen_-_blue_city_in_Morocco.jpg",
+    "width": 2000,
+    "height": 1500
+  },
+  "/images/destinations/fes.jpg": {
+    "title": "Fez Chouara Tannery (54238811661).jpg",
+    "author": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fez_Chouara_Tannery_(54238811661).jpg",
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/destinations/merzouga.jpg": {
+    "title": "Merzouga Dunes 2011.jpg",
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Merzouga_Dunes_2011.jpg",
+    "width": 2000,
+    "height": 1257
+  },
+  "/images/destinations/essaouira.jpg": {
+    "title": "Essaouira Harbour (62314943).jpeg",
+    "author": "Fabien Fivaz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Essaouira_Harbour_(62314943).jpeg",
+    "width": 2000,
+    "height": 1380
+  },
+  "/images/destinations/casablanca.jpg": {
+    "title": "Mezquita Hassan II (reflejo en agua).jpg",
+    "author": "Fraguando",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mezquita_Hassan_II_(reflejo_en_agua).jpg",
+    "width": 2000,
+    "height": 2000
+  },
+  "/images/destinations/atlas-mountains.jpg": {
+    "title": "Toubkal mountain peak (Unsplash).jpg",
+    "author": "Dan Gold danielcgold",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Toubkal_mountain_peak_(Unsplash).jpg",
+    "width": 2000,
+    "height": 1125
+  },
+  "/images/destinations/agadir.jpg": {
+    "title": "Agadir Beach Sunset (Summer time).jpg",
+    "author": "Hatim.laajini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agadir_Beach_Sunset_(Summer_time).jpg",
+    "width": 2000,
+    "height": 1200
+  },
+  "/images/destinations/imlchil.jpg": {
+    "title": "Isli(imlchil)-zskdan.jpg",
+    "author": "Zakaria ElQotbi from Rabat, Morocco",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Isli(imlchil)-zskdan.jpg",
+    "width": 2000,
+    "height": 1330
+  },
+  "/images/destinations/al-hoceima.jpg": {
+    "title": "Al Hoceima Quemado.jpg",
+    "author": "Abdel Jalil Bouhaj",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Hoceima_Quemado.jpg",
+    "width": 2000,
+    "height": 972
+  },
+  "/images/destinations/agafay.jpg": {
+    "title": "Agafay Desert, Morocco, 20250125 1759 7281.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agafay_Desert,_Morocco,_20250125_1759_7281.jpg",
+    "width": 2000,
+    "height": 1328
+  },
+  "/images/about/rabat-oudayas.jpg": {
+    "title": "Kasbah des Oudaias Rabat 2.jpg",
+    "author": "Steven Lek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasbah_des_Oudaias_Rabat_2.jpg",
+    "width": 2000,
+    "height": 1325
+  },
+  "/images/experiences/cultural.jpg": {
+    "title": "Drawing a henna, Jemaa el-Fnaa, Marrakesh (وشم الحناء، جامع الفنا، مراكش).jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Drawing_a_henna,_Jemaa_el-Fnaa,_Marrakesh_(%D9%88%D8%B4%D9%85_%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A1%D8%8C_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%8C_%D9%85%D8%B1%D8%A7%D9%83%D8%B4).jpg",
+    "width": 2000,
+    "height": 1547
+  },
+  "/images/experiences/food.jpg": {
+    "title": "Moroccan meat tagine with red olives and preserved lemon in earthenware.jpg",
+    "author": "الحمازي",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moroccan_meat_tagine_with_red_olives_and_preserved_lemon_in_earthenware.jpg",
+    "width": 2000,
+    "height": 2555
+  },
+  "/images/experiences/desert.jpg": {
+    "title": "Dromedaries in the Agafay Desert, Morocco, 20250125 1751 7271.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dromedaries_in_the_Agafay_Desert,_Morocco,_20250125_1751_7271.jpg",
+    "width": 2000,
+    "height": 1335
+  },
+  "/images/experiences/mountain.jpg": {
+    "title": "Michlifen, Ifrane, Middle Atlas, Morocco.jpg",
+    "author": "Der-Herr-Simo-95",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michlifen,_Ifrane,_Middle_Atlas,_Morocco.jpg",
+    "width": 2000,
+    "height": 1500
+  },
+  "/images/experiences/coastal.jpg": {
+    "title": "Essaouira harbour docks.jpg",
+    "author": "World Imaging",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Essaouira_harbour_docks.jpg",
+    "width": 2000,
+    "height": 1500
+  },
+  "/images/experiences/historical.jpg": {
+    "title": "Ksar Aït Benhaddou, Marocco (أيت بن حدو، المغرب, ⴰⵢⵜ ⵃⴰⴷⴷⵓ).jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou,_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8,_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg",
+    "width": 2000,
+    "height": 1237
+  },
+  "/images/trips/rif-akchour.jpg": {
+    "title": "Landscape of Akchour in the riff mountains of Morocco.jpg",
+    "author": "Fatima.ouahid",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Landscape_of_Akchour_in_the_riff_mountains_of_Morocco.jpg",
+    "width": 2000,
+    "height": 2667
+  },
+  "/images/trips/chefchaouen-valley.jpg": {
+    "title": "Chauen.jpg",
+    "author": "Gabi from Alicante, Spain",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chauen.jpg",
+    "width": 2000,
+    "height": 1125
+  },
+  "/images/gallery/fes-bab-boujloud.jpg": {
+    "title": "Bab Bou Jeloud (Fes, Marocco).jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud_(Fes,_Marocco).jpg",
+    "width": 2000,
+    "height": 2156
+  },
+  "/images/gallery/akchour-waterfall.jpg": {
+    "title": "Akchour waterfall trail.jpg",
+    "author": "Sgroey",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akchour_waterfall_trail.jpg",
+    "width": 2000,
+    "height": 2500
+  },
+  "/images/gallery/koutoubia.jpg": {
+    "title": "Koutoubia minaret from the city.JPG",
+    "author": "Schorle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Koutoubia_minaret_from_the_city.JPG",
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/gallery/chefchaouen-street.jpg": {
+    "title": "Chefchaouen Street B.jpg",
+    "author": "Mark Fischer",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chefchaouen_Street_B.jpg",
+    "width": 2000,
+    "height": 1328
+  },
+  "/images/trips/ketama-snow.jpg": {
+    "title": "ثلوج كتامة.jpg",
+    "author": "Abdechafi El Azouzi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AB%D9%84%D9%88%D8%AC_%D9%83%D8%AA%D8%A7%D9%85%D8%A9.jpg",
+    "width": 2000,
+    "height": 1125
+  },
+  "/images/trips/ketama-cedars.jpg": {
+    "title": "شجر الارز بكتامة.jpg",
+    "author": "Abdechafi El Azouzi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%AC%D8%B1_%D8%A7%D9%84%D8%A7%D8%B1%D8%B2_%D8%A8%D9%83%D8%AA%D8%A7%D9%85%D8%A9.jpg",
+    "width": 2000,
+    "height": 1500
+  },
+  "/images/trips/rif-snow.jpg": {
+    "title": "A snowy day in the Rif Mountains.jpg",
+    "author": "Der-Herr-Simo-95",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_snowy_day_in_the_Rif_Mountains.jpg",
+    "width": 2000,
+    "height": 1500
+  }
+}
